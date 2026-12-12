@@ -1,26 +1,31 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter), var(--font-noto-sans-thai), sans-serif;
+  --font-inter: var(--font-inter), var(--font-noto-sans-thai), sans-serif;
+  --font-outfit: var(--font-outfit), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #191919;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #191919;
+  color: #ffffff;
+  font-family: var(--font-inter), var(--font-noto-sans-thai), sans-serif;
+}
+
+/* Outside white stroke matching Figma strokeAlign="OUTSIDE" on Axercise logo */
+.logo-outline-plus {
+  color: #171717;
+  -webkit-text-stroke: 2.444px #ffffff;
+  paint-order: stroke fill;
+}
+
+.logo-outline-cise {
+  color: #171717;
+  -webkit-text-stroke: 2.334px #ffffff;
+  paint-order: stroke fill;
 }
