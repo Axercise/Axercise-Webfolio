@@ -5,7 +5,7 @@ export function MockupCharacter() {
       <div className="absolute left-[27.44%] top-[88.75%] h-[8.36%] w-[45.02%]">
         <div className="absolute inset-[-19.23%_-4.76%]">
           <img
-            src="/assets/ellipse-shadow.svg"
+            src="/svg/decor/ellipse-shadow.svg"
             alt=""
             className="block max-w-none h-full w-full"
           />
@@ -15,7 +15,7 @@ export function MockupCharacter() {
       {/* Ambient Blurred Glow Behind Subject (Mockup_standupguy 2) */}
       <div className="absolute inset-0 blur-[15px]">
         <img
-          src="/assets/mockup-standupguy.png"
+          src="/images/hero/mockup-standupguy.png"
           alt=""
           aria-hidden="true"
           className="block h-full w-full object-cover"
@@ -25,7 +25,7 @@ export function MockupCharacter() {
       {/* Crisp Foreground Subject (Mockup_standupguy 1) */}
       <div className="absolute inset-0">
         <img
-          src="/assets/mockup-standupguy.png"
+          src="/images/hero/mockup-standupguy.png"
           alt="Tammadon Suksa portrait"
           className="block h-full w-full object-cover"
         />

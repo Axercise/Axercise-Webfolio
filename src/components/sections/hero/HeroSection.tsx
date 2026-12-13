@@ -2,7 +2,7 @@
 
 import { IntroduceCard } from "./IntroduceCard";
 import { MockupCharacter } from "./MockupCharacter";
-import { Navbar } from "./Navbar";
+import { Navbar } from "@/components/layout/Navbar";
 
 export function HeroSection() {
   const handleScrollDown = () => {
@@ -23,7 +23,7 @@ export function HeroSection() {
       {/* Minecraft Architectural Wireframe Background */}
       <div className="pointer-events-none absolute left-1/2 top-[68px] sm:top-[79px] z-0 aspect-[1442/806.2] w-[max(100vw,1442px)] -translate-x-1/2 -ml-[0.5px] select-none">
         <img
-          src="/assets/minecraft-background.svg"
+          src="/svg/backgrounds/minecraft-background.svg"
           alt=""
           className="block max-w-none h-full w-full"
         />
@@ -44,7 +44,7 @@ export function HeroSection() {
           <div className="relative h-full w-full">
             <div className="absolute inset-[-70.59%_-16.12%] [mask-image:linear-gradient(to_bottom,black_80%,transparent_100%)]">
               <img
-                src="/assets/bottom-blur-fade.svg"
+                src="/svg/backgrounds/bottom-blur-fade.svg"
                 alt=""
                 className="block max-w-none h-full w-full"
               />
@@ -60,12 +60,14 @@ export function HeroSection() {
         aria-label="Scroll down"
         className="absolute left-1/2 bottom-6 lg:bottom-[max(24px,calc(100dvh-746px))] z-30 flex h-[21px] w-[39px] -translate-x-1/2 -ml-[0.5px] cursor-pointer items-center justify-center"
       >
-        <span className="flex-none rotate-180 h-full w-full">
-          <img
-            src="/assets/scroll-down-chevron.svg"
-            alt=""
-            className="block max-w-none h-full w-full"
-          />
+        <span className="animate-scroll-float flex h-full w-full items-center justify-center">
+          <span className="flex-none rotate-180 h-full w-full">
+            <img
+              src="/svg/icons/scroll-down-chevron.svg"
+              alt=""
+              className="block max-w-none h-full w-full"
+            />
+          </span>
         </span>
       </button>
     </section>

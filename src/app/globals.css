@@ -29,3 +29,75 @@ body {
   -webkit-text-stroke: 2.334px #ffffff;
   paint-order: stroke fill;
 }
+
+@keyframes scroll-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.animate-scroll-float {
+  animation: scroll-float 2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scroll-float {
+    animation: none;
+  }
+}
+
+/* Introduction card perimeter fade light orbiting from Explore */
+@keyframes card-trace-head {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+@keyframes card-trace-mid {
+  from {
+    stroke-dashoffset: 10;
+  }
+  to {
+    stroke-dashoffset: -90;
+  }
+}
+
+@keyframes card-trace-tail {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: -76;
+  }
+}
+
+.card-border-trace-head {
+  stroke-dasharray: 8 92;
+  animation: card-trace-head 5.5s linear infinite;
+}
+
+.card-border-trace-mid {
+  stroke-dasharray: 18 82;
+  animation: card-trace-mid 5.5s linear infinite;
+}
+
+.card-border-trace-tail {
+  stroke-dasharray: 32 68;
+  animation: card-trace-tail 5.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-border-trace-head,
+  .card-border-trace-mid,
+  .card-border-trace-tail {
+    animation: none;
+  }
+}
